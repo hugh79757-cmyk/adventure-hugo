@@ -1,0 +1,13 @@
+# Adventure Tours Guide SEO/GEO information
+# Site: https://adventure.techpawz.com/
+
+## Site topic
+Discover adventure tours, trekking routes, and outdoor experiences. Your English-language guide to unforgettable journeys.
+
+## Main paths
+- / : Home
+- /posts/ : All posts
+- /sitemap.xml : All post URLs and modification dates
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
